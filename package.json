@@ -1,0 +1,17 @@
+{
+  "name": "nonprofit-audio-action-service",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --experimental-strip-types src/nonprofit_service.ts",
+    "test": "node --experimental-strip-types test/nonprofit_service.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "openai": "^4.80.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}
